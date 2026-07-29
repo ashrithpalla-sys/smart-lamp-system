@@ -1,0 +1,47 @@
+system:
+
+  mode: simulation
+
+  debug: true
+
+
+camera:
+
+  index: 0
+
+  width: 1280
+
+  height: 720
+
+  fps: 30
+
+
+vision:
+
+  yolo_model: yolo11n.pt
+
+  confidence_threshold: 0.35
+
+
+behavior:
+
+  disengage_seconds: 8
+
+  attention_retry_seconds: 10
+
+
+memory:
+
+  database: memories.db
+
+
+hardware:
+
+  serial_port: /dev/ttyUSB0
+
+  baudrate: 115200
+
+
+llm:
+
+  model: gpt-4.1-mini
