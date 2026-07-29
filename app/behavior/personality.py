@@ -20,3 +20,22 @@ class Personality:
         return (
             self.traits["energy"]
         )
+    
+    async def behavior_loop(self):
+
+        while True:
+
+
+            self.fsm.update(
+                world
+            )
+
+
+            self.planner.execute(
+                self.fsm.state
+            )
+
+
+            await asyncio.sleep(
+                0.1
+            )
